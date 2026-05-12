@@ -1,0 +1,7 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+dependencies = [
+    "langchain",
+    "langgraph",
+]

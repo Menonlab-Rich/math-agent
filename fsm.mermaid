@@ -1,0 +1,11 @@
+stateDiagram-v2
+    [*] --> Formalizer : Prompt
+    Formalizer --> Orchestrator : Structured Formal Math
+    Orchestrator --> Prover : DAG
+    Prover --> Prover : Error: math, timeout, syntax
+    Prover --> Verifier : No Error - Prover Output / DAG
+    Verifier --> Verifier : Compile Error, Sorry
+    Verifier --> Deformalizer : Verified Output
+    Prover --> Deformalizer : Proved results
+    Verifier --> Prover : False assumptions / Bad math
+    Deformalizer --> [*] : Report
