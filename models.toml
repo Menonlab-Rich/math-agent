@@ -1,0 +1,22 @@
+[models.default]
+"gemini_pro"
+
+[models.openai]
+provider = "openai"
+model = "gpt-4o"
+temperature = 0.0
+
+[models.gemini_lite]
+provider = "google_genai"
+model = "gemini-2.5-flash"
+temperature = 0.0
+
+[models.gemini_pro]
+provider = "google_genai"
+model = "gemini-3.1-pro-preview"
+temperature = 0.0
+
+[models.claude_sonnet]
+provider = "anthropic"
+model = "claude-3-5-sonnet-latest"
+temperature = 0.0

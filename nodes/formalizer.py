@@ -1,6 +1,15 @@
+from helpers.llm_helpers import invoke_structured_node
+from schema.formalizer import FormalizerOutput, FormalizerReturn
 from schema.state import AgentState
-from schema.formalizer import FormalizerOutput
 
-def formalizer_node(state: AgentState):
-    # TODO: Implement Formalizer logic
-    return state
+
+def formalizer_node(state: AgentState) -> FormalizerReturn:
+    # Execute the unstructured LLM pipeline
+    return invoke_structured_node(
+        schema=FormalizerOutput,
+        template_dir="formalizer",
+        concept=state.get("informal_concept", ""),
+    ).model_dump()
+    
+
+

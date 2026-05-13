@@ -1,4 +1,5 @@
-from pydantic import BaseModel
+from typing import TypedDict
 
-class OrchestratorOutput(BaseModel):
+
+class OrchestratorOutput(TypedDict):
     pass
